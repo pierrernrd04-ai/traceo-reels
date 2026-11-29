@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-16",
+ "maj": "2026-11-29",
  "videos": [
   {
    "id": "v01-meme-endroit",
@@ -177,6 +177,16 @@
      "jaime": 0,
      "duree_moy_s": 3.089,
      ">3s": 19.4
+    },
+    "2026-11-29": {
+     "vues": 219,
+     "couverture": 170,
+     "partages": 0,
+     "enregistrements": 0,
+     "commentaires": 0,
+     "jaime": 0,
+     "duree_moy_s": 3.042,
+     ">3s": 19.0
     }
    },
    "instagram_statut": "publié le 2026-11-06 10:00 (Metricool PUBLISHED)"
@@ -258,6 +268,16 @@
      "commentaires": 0,
      "jaime": 0,
      "duree_moy_s": 4.439,
+     ">3s": 34.2
+    },
+    "2026-11-29": {
+     "vues": 235,
+     "couverture": 197,
+     "partages": 0,
+     "enregistrements": 0,
+     "commentaires": 0,
+     "jaime": 0,
+     "duree_moy_s": 4.414,
      ">3s": 34.2
     }
    },
@@ -505,8 +525,13 @@
    "controles": "contrôle visuel contact.jpg + carte-2km-sheet OK ; QC h264 1080x1920, -14,0 LUFS ; caption.py : REVIEW (seule alerte : appel à l'action non reconnu en français) ; detect.py 63,6",
    "instagram": null,
    "instagram_note": "en tête du stock : outils vidIQ absents de la session du 31/10",
-   "youtube": null,
-   "youtube_note": "YouTube en attente : quota Metricool de novembre plein (20/20)",
+   "youtube": {
+    "date": "2026-11-30 18:00",
+    "metricool_id": 446553411,
+    "titre": "Je tape 2 km : ma plus petite boucle de course sort en 10 secondes #running",
+    "statut": "programmé (pilote)"
+   },
+   "youtube_note": "programmé le 29/11 avec le quota de novembre restant",
    "pinterest": null,
    "resultats": {}
   },
@@ -1098,10 +1123,21 @@
    "ig_audit": "Rien de neuf : 0 Reel paru depuis le 07/11. w03 (tier list, humour) garde 34 % >3 s contre 19 % pour w01 : refaire humour complice + fonction montrée.",
    "ig_plan": "Semaine du 16/11 : 1 Short YouTube par jour possible avec le quota restant (5 après celui du 17/11) ; Instagram à 0 tant que vidIQ n'est pas reconnecté.",
    "menu_demain": "studio/menus/2026-11-17.json (12 scripts)"
+  },
+  {
+   "date": "2026-11-29 (pilote 17 h 10)",
+   "mesure": "IG 28 j : 2 Reels (06 et 07/11), aucun nouveau. YT : 5199 vues du 01 au 24/11.",
+   "alerte": "Pas d'exécution du 17 au 28/11 : aucun menu pour le 29/11. vidIQ toujours à reconnecter (needs_reconnect).",
+   "menu": "aucun menu ni choix pour le 29/11 → rien fabriqué ; stock de 17 vidéos ≥ 3, pas de création D",
+   "publie": "YouTube : m1031-je-tape-2-km programmé 30/11 18:00 (stock jamais paru sur YouTube, quota de novembre 16/20)",
+   "garder": "aucun",
+   "crees": 0,
+   "reperage": "Metricool : aucun concurrent configuré ; vidIQ : connecteur à reconnecter",
+   "menu_demain": "studio/menus/2026-11-30.json (12 scripts)"
   }
  ],
  "analyse": {
-  "date": "2026-11-16",
+  "date": "2026-11-29",
   "score": "(partages + 0,8 × enreg. + 0,5 × comm.) / 1000 comptes atteints, départagé par le taux >3 s",
   "top": [
    {
@@ -1143,18 +1179,19 @@
     ">3s": 15.8
    }
   ],
-  "note": "Relevé du 16/11 : aucun nouveau Reel IG depuis le 07/11 (vidIQ à reconnecter). w03 232 vues 34,0 % >3 s, w01 216 vues 19,3 % >3 s, score 0 tous deux. Top et flop inchangés. YouTube (YTEV02) : 2 026 vues du 01 au 13/11 (318 le 13/11) ; 14-16/11 pas encore remontés.",
+  "note": "Relevé du 29/11 : aucun nouveau Reel IG depuis le 07/11 (vidIQ à reconnecter). w03 235 vues 34,2 % >3 s, w01 219 vues 19,0 % >3 s, score 0. Top et flop inchangés. YouTube (YTEV02) : 5199 vues du 01 au 24/11 ; pics 1 191 le 14/11 (lendemain du Short « Vendredi 13 ») et 689 le 18/11 (lendemain de « Lundi, 18 h 30 ») ; 25-28/11 pas encore remontés. Abonnés YT (YTEV01) : 3.",
   "audit_lundi_26_10": "ig-audit : 26 Reels du 09 au 17/10, médiane ≈ 266 vues. Le taux >3 s sépare top et flop (gaming 44,6 %, « 10 000 pas » 50 %, « Graphique » 47,3 % contre 12 à 16 % pour « Courir le soir », « Météo », « Départ : canapé »). Refaire : humour complice et démonstration d'une fonction. Arrêter : ambiance/voyage sans fonction montrée. n=26, signaux faibles (0 à 2 partages par Reel).",
   "audit_lundi_02_11": "ig-audit : rien de neuf à auditer (0 Reel paru depuis le 17/10, 26 Reels du 09 au 17/10). Conclusions du 26/10 maintenues : refaire humour complice et démo d'une fonction ; arrêter ambiance sans fonction montrée. Blocage principal : aucune publication Instagram possible (vidIQ absent, Metricool plein).",
   "audit_lundi_16_11": "ig-audit : rien de neuf à auditer (0 Reel paru depuis le 07/11). Conclusions du 26/10 maintenues. YouTube porte seul la croissance : 2 026 vues en 13 jours. Blocage principal : publication Instagram impossible (vidIQ à reconnecter)."
  },
  "veille": {
-  "date": "2026-11-16",
+  "date": "2026-11-29",
   "metricool": "aucun concurrent Instagram configuré (IGCR vide)",
   "vidiq": "sautée : connecteur vidIQ à reconnecter dans Claude"
  },
  "metricool_quota": {
   "2026-10": "dépassé : Metricool refuse les publications (« account limit reached », v03 du 21/10). Ne rien ajouter.",
-  "2026-11": "15/20 au 16/11 : non brouillon = IG 06 et 07/11, YT 01 à 08/11, YT 10, 11, 12 et 13/11 (publiés), YT 17/11 m1116 (programmé). Gardé pour les vidéos du menu (5 restantes)."
+  "2026-11": "16/20 au 29/11 : IG 06 et 07/11, YT 01 à 08, 10 à 13 et 17/11 (publiés), YT 30/11 m1031 (programmé).",
+  "2026-12": "0/20 au 29/11."
  }
 }
