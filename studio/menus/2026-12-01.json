@@ -1,0 +1,371 @@
+{
+ "date": "2026-12-01",
+ "genere": "2026-11-30T17:20:00+01:00",
+ "note": "Sans choix de ta part avant 17 h 10, je prends le n°1. Instagram : le connecteur vidIQ doit être reconnecté dans Claude. YouTube : la vidéo choisie part le lendemain à 18:00 (quota Metricool de décembre : 1/20).",
+ "scripts": [
+  {
+   "id": "s01",
+   "titre": "Stop au même tour",
+   "mecanique": "Negative Command (#2)",
+   "duree": 13,
+   "accroche": "Stop au même tour tout l'hiver. Règle 30 minutes, regarde.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Stop au même tour tout l'hiver."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "Règle 30 minutes."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Ta boucle sort en 10 secondes environ, par des rues que tu n'as jamais courues."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Retour à ta porte. Lien en bio."
+    }
+   ],
+   "legende": "Envoie-le à celui qui court le même tour depuis septembre.\n\nRègle une durée de 10 min à 4 h : Traceo trace ton parcours de course à pied depuis chez toi, par des rues que tu n'as jamais courues, et te ramène au départ. Ton footing d'hiver change à chaque sortie. (Illustration)\n\n#running #courseapied #footing #runninghiver",
+   "titre_youtube": "Stop au même tour tout l'hiver : règle 30 minutes de running #running",
+   "pourquoi": "Seule accroche du jour notée « forte » (80,2) ; démo d'une fonction, ce que l'audit du 26/10 dit de refaire.",
+   "note_accroche": 80.2,
+   "rang": 1
+  },
+  {
+   "id": "s02",
+   "titre": "1er décembre, case 1",
+   "mecanique": "Cold Open Demo (#18)",
+   "duree": 13,
+   "accroche": "1er décembre : je règle 5 km. Regarde ma première case s'ouvrir.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "1er décembre. Je règle 5 km."
+    },
+    {
+     "t": "3–7 s",
+     "texte": "Case 1 : la boucle sort en 10 secondes environ."
+    },
+    {
+     "t": "7–10 s",
+     "texte": "Par des rues que je n'ai jamais courues."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Retour au départ. Lien en bio."
+    }
+   ],
+   "legende": "Enregistre-le pour ta sortie de ce soir.\n\nDécembre commence : règle 5 km et Traceo trace ton parcours de course à pied depuis chez toi, par des rues nouvelles, avec retour au départ. Une boucle neuve pour ouvrir le mois. (Illustration)\n\n#running #courseapied #footing #decembre",
+   "titre_youtube": "1er décembre : je règle 5 km, ma boucle de running sort en 10 secondes #running",
+   "pourquoi": "Les démos à froid datées portent YouTube : « Vendredi 13 » a précédé le pic de 1 191 vues du 14/11, « Lundi, 18 h 30 » celui de 689 vues du 18/11.",
+   "note_accroche": 46.5,
+   "rang": 2
+  },
+  {
+   "id": "s03",
+   "titre": "Calendrier de l'Avent du coureur",
+   "mecanique": "The Reveal (#24)",
+   "duree": 14,
+   "accroche": "Ton calendrier de l'Avent de coureur : 24 cases, 24 boucles neuves. Regarde.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Ton calendrier de l'Avent de coureur."
+    },
+    {
+     "t": "3–7 s",
+     "texte": "Derrière chaque case : une boucle depuis ta porte."
+    },
+    {
+     "t": "7–11 s",
+     "texte": "Traceo se souvient des rues déjà proposées et cherche des rues nouvelles."
+    },
+    {
+     "t": "11–14 s",
+     "texte": "Case du jour : lien en bio."
+    }
+   ],
+   "legende": "Envoie-le à ton binôme de course pour décembre.\n\nChaque sortie de décembre peut ouvrir une case : Traceo trace un parcours de course à pied depuis chez toi et se souvient des rues déjà proposées. Running de l'Avent, sans chocolat. (Illustration)\n\n#running #courseapied #footing #calendrierdelavent",
+   "titre_youtube": "Le calendrier de l'Avent du coureur : une boucle de running neuve par case #running",
+   "pourquoi": "Saisonnier et visuel (grille de cases), dans la ligne du « tier list » qui garde 34 % de vues >3 s sur Instagram.",
+   "note_accroche": 45.6,
+   "rang": 3
+  },
+  {
+   "id": "s04",
+   "titre": "42 km depuis ta porte",
+   "mecanique": "The Superlative (#26)",
+   "duree": 14,
+   "accroche": "42 km depuis ta porte : la plus longue boucle de Traceo. Regarde-la sortir.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "42 km depuis ta porte."
+    },
+    {
+     "t": "3–7 s",
+     "texte": "La plus longue boucle que Traceo peut tracer."
+    },
+    {
+     "t": "7–11 s",
+     "texte": "Un marathon en boucle, par des rues que tu n'as jamais courues."
+    },
+    {
+     "t": "11–14 s",
+     "texte": "Retour au départ. Lien en bio."
+    }
+   ],
+   "legende": "Envoie-le à ton ami qui prépare un marathon.\n\nDe 2 à 42 km : Traceo trace ton parcours de course à pied depuis chez toi et te ramène au départ. Ta sortie longue peut traverser toute ta ville. (Illustration)\n\n#running #courseapied #footing #marathon",
+   "titre_youtube": "42 km depuis ta porte : la plus longue boucle de running de Traceo #running",
+   "pourquoi": "Compteur qui monte + carte qui grandit : le format compteur de « Je tape 2 km », dans l'autre sens.",
+   "note_accroche": 47.8,
+   "rang": 4
+  },
+  {
+   "id": "s05",
+   "titre": "3 réflexes du soir",
+   "mecanique": "Numbered With A Favourite (#11)",
+   "duree": 15,
+   "accroche": "3 réflexes pour courir le soir en décembre. Le n°3, personne n'y pense.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "3 réflexes pour courir le soir en décembre."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "1. Le mode nuit : carte contrastée."
+    },
+    {
+     "t": "6–9 s",
+     "texte": "2. Le guidage vocal : les yeux sur la rue."
+    },
+    {
+     "t": "9–12 s",
+     "texte": "3. L'export Garmin, Strava ou GPX vers ta montre."
+    },
+    {
+     "t": "12–15 s",
+     "texte": "Lien en bio."
+    }
+   ],
+   "legende": "Enregistre-le avant ta prochaine sortie du soir.\n\nMode nuit, guidage vocal, export vers ta montre : Traceo trace ton parcours de course à pied depuis chez toi, et tu gardes la tête levée. Courir le soir en hiver, sans chercher ton chemin.\n\n#running #courseapied #footing #courirlesoir",
+   "titre_youtube": "3 réflexes pour courir le soir en décembre (le n°3, personne n'y pense) #running",
+   "pourquoi": "Liste de fonctions réelles : l'audit dit de refaire les démos de fonction ; le menu du 30/11 en proposait déjà une version réglages.",
+   "note_accroche": 43.9,
+   "rang": 5
+  },
+  {
+   "id": "s06",
+   "titre": "Je construis Traceo",
+   "mecanique": "Insider Leak (#8)",
+   "duree": 13,
+   "accroche": "Je construis Traceo. Voici ses 10 secondes, en vrai.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Je construis Traceo. Voici ses 10 secondes."
+    },
+    {
+     "t": "3–7 s",
+     "texte": "Il trace plusieurs itinéraires depuis ta porte."
+    },
+    {
+     "t": "7–10 s",
+     "texte": "Il garde celui qui a le plus de rues nouvelles."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Tu cours. Lien en bio."
+    }
+   ],
+   "legende": "Commente « boucle » si tu veux voir la tienne.\n\nPendant environ 10 secondes, Traceo compare plusieurs itinéraires de course à pied et garde celui qui a le plus de rues que tu n'as jamais courues. Ton parcours de running part et revient à ta porte. (Illustration)\n\n#running #courseapied #footing #coulisses",
+   "titre_youtube": "Je construis Traceo : ce qu'il fait pendant ses 10 secondes #running",
+   "pourquoi": "Coulisses du fondateur : face caméra possible si Pierre fournit une prise, sinon carte qui compare les itinéraires.",
+   "note_accroche": 47.0,
+   "rang": 6
+  },
+  {
+   "id": "s07",
+   "titre": "Le 31 décembre",
+   "mecanique": "The Deadline (#19)",
+   "duree": 13,
+   "accroche": "31 décembre : d'ici là, tu ne cours plus jamais le même tour.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "31 décembre."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "D'ici là, plus jamais le même tour."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Une boucle neuve à chaque sortie, depuis ta porte."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Lien en bio."
+    }
+   ],
+   "legende": "Enregistre-le et reviens le 31.\n\nUn mois, une boucle neuve à chaque sortie : Traceo trace ton parcours de course à pied par des rues que tu n'as jamais courues et te ramène au départ. Ton running de décembre ne repasse pas deux fois au même endroit. (Illustration)\n\n#running #courseapied #footing #finannee",
+   "titre_youtube": "D'ici le 31 décembre, plus jamais le même parcours de running #running",
+   "pourquoi": "Échéance claire et calendrier qui défile, même mécanique que « Le 11 novembre » (menu du 10/11).",
+   "note_accroche": 43.5,
+   "rang": 7
+  },
+  {
+   "id": "s08",
+   "titre": "Carte normale ou mode nuit",
+   "mecanique": "Head To Head (#17)",
+   "duree": 13,
+   "accroche": "Carte normale ou mode nuit à 18 h ? Tu ne liras qu'une seule des deux.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Carte normale ou mode nuit, à 18 h ?"
+    },
+    {
+     "t": "3–7 s",
+     "texte": "À gauche : carte claire, écran qui éblouit."
+    },
+    {
+     "t": "7–10 s",
+     "texte": "À droite : mode nuit, carte contrastée."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Lien en bio."
+    }
+   ],
+   "legende": "Dis en commentaire : gauche ou droite ?\n\nLe mode nuit de Traceo garde ta carte lisible quand tu cours le soir. Ton parcours de course à pied part de chez toi et y revient. (Illustration)\n\n#running #courseapied #footing #courirlanuit",
+   "titre_youtube": "Carte normale ou mode nuit à 18 h : laquelle tu lis en courant ? #running",
+   "pourquoi": "Écran partagé gauche/droite, comme « Même 6 km » ; question qui appelle un commentaire.",
+   "note_accroche": 39.9,
+   "rang": 8
+  },
+  {
+   "id": "s09",
+   "titre": "10 secondes au lieu de chercher",
+   "mecanique": "Time Collapse (#5)",
+   "duree": 13,
+   "accroche": "Chercher un parcours sur une carte : long. Avec Traceo : 10 secondes environ.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Chercher un parcours sur une carte : long."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "Avec Traceo : 10 secondes environ."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Tu choisis 2 à 42 km ou 10 min à 4 h. La boucle sort."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Lien en bio."
+    }
+   ],
+   "legende": "Trace ta boucle gratuite : lien en bio.\n\nTraceo trace un parcours de course à pied depuis chez toi en 10 secondes environ, dans le navigateur de ton téléphone, sans appli à télécharger. Ton footing est prêt avant tes lacets.\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Trouver un parcours de running en 10 secondes au lieu de chercher sur une carte #running",
+   "pourquoi": "Chronomètre à l'écran : rythme rapide pour un format 13 s.",
+   "note_accroche": 42.0,
+   "rang": 9
+  },
+  {
+   "id": "s10",
+   "titre": "Trop froid pour courir longtemps",
+   "mecanique": "The Objection (#12)",
+   "duree": 13,
+   "accroche": "« Il fait trop froid pour sortir longtemps. » D'accord : règle 20 minutes.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "« Il fait trop froid pour sortir longtemps. »"
+    },
+    {
+     "t": "3–6 s",
+     "texte": "D'accord : règle 20 minutes."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Une boucle courte, par des rues nouvelles."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Retour au chaud. Lien en bio."
+    }
+   ],
+   "legende": "Envoie-le à celui qui a rangé ses baskets pour l'hiver.\n\nRègle une durée à partir de 10 min : Traceo trace ton parcours de course à pied depuis chez toi et te ramène au départ. Un running court, mais pas le même tour. (Illustration)\n\n#running #courseapied #footing #runninghiver",
+   "titre_youtube": "Trop froid pour courir longtemps ? Règle 20 minutes de running #running",
+   "pourquoi": "Humour complice sur une excuse d'hiver : la veine des « excuses », que l'audit dit de refaire.",
+   "note_accroche": 39.0,
+   "rang": 10
+  },
+  {
+   "id": "s11",
+   "titre": "Tout le Premium",
+   "mecanique": "The Replacement (#4)",
+   "duree": 13,
+   "accroche": "4,99 € pour 31 jours, sans abonnement : voilà tout le Premium.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "4,99 € pour 31 jours. Sans abonnement."
+    },
+    {
+     "t": "3–7 s",
+     "texte": "Boucles par les petites rues."
+    },
+    {
+     "t": "7–10 s",
+     "texte": "« Je pars courir », mode invisible, messages."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Gratuit pour commencer. Lien en bio."
+    }
+   ],
+   "legende": "Trace ta boucle gratuite : lien en bio.\n\nTraceo est gratuit pour commencer, sans compte pour ta première sortie. Le Premium ajoute les boucles par les petites rues : 4,99 € pour 31 jours, sans abonnement, pour ton running de tous les jours.\n\n#running #courseapied #footing #applicationrunning",
+   "titre_youtube": "Tout le Premium de Traceo : 4,99 € pour 31 jours, sans abonnement #running",
+   "pourquoi": "Prix réel affiché, sans promesse : utile avant les fêtes, quand on cherche une idée de cadeau running.",
+   "note_accroche": 49.2,
+   "rang": 11
+  },
+  {
+   "id": "s12",
+   "titre": "Tes jambes le courent sans toi",
+   "mecanique": "Nobody Tells You (#3)",
+   "duree": 13,
+   "accroche": "Personne ne te le dit : ton tour habituel, tes jambes le courent sans toi.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Personne ne te le dit :"
+    },
+    {
+     "t": "3–6 s",
+     "texte": "ton tour habituel, tes jambes le courent sans toi."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Une rue nouvelle, et ta tête revient dans la sortie."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Lien en bio."
+    }
+   ],
+   "legende": "Envoie-le à quelqu'un qui court toujours au même endroit.\n\nTraceo trace un parcours de course à pied depuis chez toi, par des rues que tu n'as jamais courues, et te ramène au départ. Ton footing redevient une découverte.\n\n#running #courseapied #footing #motivationrunning",
+   "titre_youtube": "Ton tour habituel de running, tes jambes le courent sans toi #running",
+   "pourquoi": "Angle d'opinion, plus risqué : à garder si tu veux tester un ton plus personnel.",
+   "note_accroche": 25.9,
+   "rang": 12
+  }
+ ]
+}
