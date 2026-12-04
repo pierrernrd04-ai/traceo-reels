@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-05",
+ "genere": "2026-12-04T17:30:00+01:00",
+ "note": "Sans choix de ta part avant 17 h 10, je prends le n°1. Instagram : le connecteur vidIQ doit être reconnecté dans Claude. YouTube : la vidéo choisie part le lendemain à 18:00 (quota Metricool de décembre : 5/20).",
+ "scripts": [
+  {
+   "id": "s01",
+   "rang": 1,
+   "titre": "Stop au même lac",
+   "mecanique": "Negative Command (#2)",
+   "duree": 13,
+   "accroche": "Stop au même tour du lac le samedi. Règle 10 km, regarde.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Stop au même tour du lac le samedi."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "Règle 10 km."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Une boucle sort en 10 secondes environ, par des rues que tu n'as jamais courues."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Retour à ta porte. Lien en bio."
+    }
+   ],
+   "legende": "Envoie-le à celui qui fait le tour du lac chaque samedi.\n\nRègle une distance de 2 à 42 km : Traceo trace ton parcours de course à pied en boucle depuis chez toi, par des rues que tu n'as jamais courues, et te ramène au départ. Ton running du samedi change de décor. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Stop au même tour du lac : règle 10 km de running en boucle #running",
+   "pourquoi": "Cinquième ordre négatif : les quatre précédents (tour, parc, allers-retours, quai) notent tous autour de 80 ; on garde la formule avec le décor du samedi matin. Repère réel : le Reel « tier list » (w03) tient 34,5 % de vues au-delà de 3 s contre 19 % pour w01.",
+   "note_accroche": 77.6
+  },
+  {
+   "id": "s02",
+   "rang": 2,
+   "titre": "Si tu as 45 minutes",
+   "mecanique": "If This, Then Watch (#10)",
+   "duree": 13,
+   "accroche": "Si tu as 45 minutes samedi matin, cette boucle est pour toi.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Si tu as 45 minutes samedi matin…"
+    },
+    {
+     "t": "3–6 s",
+     "texte": "Règle 45 minutes."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Ta boucle sort en 10 secondes environ."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Retour à ta porte avant le café. Lien en bio."
+    }
+   ],
+   "legende": "Envoie-le à ton binôme du samedi matin.\n\nRègle une durée de 10 minutes à 4 heures : Traceo trace ton parcours de course à pied depuis chez toi, par des rues nouvelles, et te ramène au départ. Ton footing du samedi tient dans ton créneau. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "45 minutes samedi matin : ta boucle de running sort en 10 secondes #running",
+   "pourquoi": "Situation précise et horaire réaliste ; dernier usage de cette mécanique il y a plus de trois semaines.",
+   "note_accroche": 47.6
+  },
+  {
+   "id": "s03",
+   "rang": 3,
+   "titre": "Samedi 9 h, 1 h 30",
+   "mecanique": "Cold Open Demo (#18)",
+   "duree": 13,
+   "accroche": "Samedi matin, je tape 1 h 30. Regarde ma sortie longue sortir.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Samedi matin, je tape 1 h 30."
+    },
+    {
+     "t": "3–7 s",
+     "texte": "Traceo compare plusieurs itinéraires."
+    },
+    {
+     "t": "7–10 s",
+     "texte": "Il garde celui qui a le plus de rues nouvelles."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Retour à ma porte. Lien en bio."
+    }
+   ],
+   "legende": "Enregistre-le pour ta sortie longue du week-end.\n\nRègle une durée de 10 minutes à 4 heures : Traceo trace ton parcours de course à pied depuis chez toi et garde l'itinéraire qui a le plus de rues nouvelles. Ta sortie longue du samedi, sans tourner en rond. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Samedi matin : je tape 1 h 30, ma sortie longue de running sort #running",
+   "pourquoi": "La démo d'une fonction est ce qui marche le mieux depuis l'audit du 26/10 (Reel gaming 44,1 % au-delà de 3 s) ; ici la durée longue, pas encore montrée en démo un samedi.",
+   "note_accroche": 45.6
+  },
+  {
+   "id": "s04",
+   "rang": 4,
+   "titre": "Le diamant",
+   "mecanique": "The Reveal (#24)",
+   "duree": 14,
+   "accroche": "Voici le diamant Traceo : toutes les 100 sorties, 31 jours offerts.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Voici le diamant Traceo."
+    },
+    {
+     "t": "3–7 s",
+     "texte": "Toutes les 100 sorties, tu en gagnes un."
+    },
+    {
+     "t": "7–11 s",
+     "texte": "Un diamant = 31 jours de Premium."
+    },
+    {
+     "t": "11–14 s",
+     "texte": "Ta prochaine boucle compte. Lien en bio."
+    }
+   ],
+   "legende": "Enregistre-le si tu cours plusieurs fois par semaine.\n\nAvec Traceo, un diamant toutes les 100 sorties = 31 jours de Premium. Chaque parcours de course à pied tracé depuis chez toi passe par des rues nouvelles.\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Le diamant Traceo : 31 jours de Premium toutes les 100 sorties #running",
+   "pourquoi": "Fait produit réel et rarement montré ; m1020 l'a déjà abordé en octobre, on le reprend en révélation courte.",
+   "note_accroche": 45.6
+  },
+  {
+   "id": "s05",
+   "rang": 5,
+   "titre": "Le tour du lac contre 10 km neufs",
+   "mecanique": "Head To Head (#17)",
+   "duree": 14,
+   "accroche": "Tour du lac contre 10 km de rues neuves. Ton samedi, tu choisis.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Tour du lac contre 10 km de rues neuves."
+    },
+    {
+     "t": "3–7 s",
+     "texte": "À gauche : le tour que tu connais par cœur."
+    },
+    {
+     "t": "7–11 s",
+     "texte": "À droite : une boucle par des rues jamais courues."
+    },
+    {
+     "t": "11–14 s",
+     "texte": "Même samedi, autre sortie. Lien en bio."
+    }
+   ],
+   "legende": "Commente « gauche » ou « droite » : tu cours lequel samedi ?\n\nÀ gauche, ton tour habituel. À droite, un parcours de course à pied en boucle que Traceo trace depuis chez toi, par des rues que tu n'as jamais courues. Même distance, autre running. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Tour du lac ou 10 km de rues neuves : ton running du samedi #running",
+   "pourquoi": "Le face-à-face pousse au commentaire (gauche ou droite), le signal qui manque le plus : 0 commentaire sur w01 et w03.",
+   "note_accroche": 44.2
+  },
+  {
+   "id": "s06",
+   "rang": 6,
+   "titre": "Pas besoin de plan",
+   "mecanique": "Permission (#20)",
+   "duree": 13,
+   "accroche": "Pas besoin de plan pour courir 12 km samedi. Règle, regarde.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Pas besoin de plan pour courir 12 km samedi."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "Règle 12 km."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Ta boucle sort depuis chez toi, par des rues jamais courues."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Retour au départ. Lien en bio."
+    }
+   ],
+   "legende": "Envoie-le à celui qui passe une heure sur une carte avant de courir.\n\nTraceo trace ton parcours de course à pied depuis chez toi en 10 secondes environ, par des rues que tu n'as jamais courues, et te ramène au départ. De 2 à 42 km, partout en France. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Pas besoin de plan pour courir 12 km : ta boucle de running sort #running",
+   "pourquoi": "Mécanique jamais utilisée dans les 14 derniers menus ; elle répond à la vraie friction (préparer un parcours) sans rien promettre de plus que les faits produit.",
+   "note_accroche": 44.0
+  },
+  {
+   "id": "s07",
+   "rang": 7,
+   "titre": "Je ne connais pas la ville",
+   "mecanique": "The Objection (#12)",
+   "duree": 13,
+   "accroche": "« Je ne connais pas la ville. » Parfait : règle 8 km, regarde.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "« Je ne connais pas la ville. » Parfait."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "Règle 8 km."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Ta boucle sort depuis ta porte, partout en France."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Retour au départ. Lien en bio."
+    }
+   ],
+   "legende": "Enregistre-le pour ton prochain week-end ailleurs.\n\nTraceo trace ton parcours de course à pied en boucle depuis là où tu es, partout en France, Corse et outre-mer compris, et te ramène au départ. Dans le navigateur, sans appli à télécharger. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "En week-end dans une ville inconnue : règle 8 km de running #running",
+   "pourquoi": "Montre la couverture France entière et le « sans appli », deux faits produit peu exploités en vidéo.",
+   "note_accroche": 42.0
+  },
+  {
+   "id": "s08",
+   "rang": 8,
+   "titre": "Courir n'importe où",
+   "mecanique": "Contrarian Flip (#22)",
+   "duree": 13,
+   "accroche": "Tous les chemins mènent à Rome. Les tiens te ramènent à ta porte.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Tous les chemins mènent à Rome."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "Les tiens te ramènent à ta porte."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Règle 6 km : une boucle par des rues jamais courues."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Retour au départ. Lien en bio."
+    }
+   ],
+   "legende": "Envoie-le à celui qui finit toujours ses footings en bus.\n\nTraceo trace ton parcours de course à pied en boucle depuis chez toi et te ramène au départ, par des rues que tu n'as jamais courues. De 2 à 42 km. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Tous les chemins mènent à Rome, ta boucle de running te ramène chez toi #running",
+   "pourquoi": "Le contre-pied de « Vendredi 13 » notait 50,6 ; on retente un proverbe retourné sur la promesse de boucle.",
+   "note_accroche": 39.4
+  },
+  {
+   "id": "s09",
+   "rang": 9,
+   "titre": "L'image néon",
+   "mecanique": "Before And After, On Screen (#13)",
+   "duree": 13,
+   "accroche": "Avant : une trace grise. Après : ta boucle en néon. Regarde.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Avant : une trace grise."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "Après : ta boucle en néon."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Une image prête à partager après ta sortie."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Trace la tienne. Lien en bio."
+    }
+   ],
+   "legende": "Enregistre-le pour ta story de samedi.\n\nAprès ta sortie, Traceo te donne une image néon de ta boucle à partager. Le parcours de course à pied, tracé depuis chez toi par des rues nouvelles, devient ton visuel de running. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Ta boucle de running en image néon à partager #running",
+   "pourquoi": "Avant/après visuel fort pour l'arrêt du pouce ; l'image néon est un fait produit peu montré.",
+   "note_accroche": 39.2
+  },
+  {
+   "id": "s10",
+   "rang": 10,
+   "titre": "Toi qui cours seul",
+   "mecanique": "The Callout (#14)",
+   "duree": 14,
+   "accroche": "Coureurs solo du samedi : 1 bouton prévient ceux à moins de 5 km.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Coureurs solo du samedi…"
+    },
+    {
+     "t": "3–7 s",
+     "texte": "Bouton « Je pars courir »."
+    },
+    {
+     "t": "7–11 s",
+     "texte": "Il prévient les coureurs à moins de 5 km. Positions arrondies."
+    },
+    {
+     "t": "11–14 s",
+     "texte": "Mode invisible si tu préfères. Premium. Lien en bio."
+    }
+   ],
+   "legende": "Envoie-le à celui qui court toujours seul.\n\nAvec Traceo Premium, le bouton « Je pars courir » prévient les coureurs à moins de 5 km, avec des positions arrondies et un mode invisible. Ton running du samedi, un peu moins solo.\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Tu cours seul ? Le bouton « Je pars courir » prévient les coureurs proches #running",
+   "pourquoi": "Seule fonction sociale du produit, jamais au menu ce mois-ci ; montrée avec les garde-fous (positions arrondies, mode invisible).",
+   "note_accroche": 44.2
+  },
+  {
+   "id": "s11",
+   "rang": 11,
+   "titre": "Sans compte",
+   "mecanique": "Nobody Tells You (#3)",
+   "duree": 13,
+   "accroche": "Personne ne te le dit : ta boucle de 5 km se trace sans compte.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Personne ne te le dit : ta boucle de 5 km se trace sans compte."
+    },
+    {
+     "t": "3–7 s",
+     "texte": "Dans le navigateur de ton téléphone."
+    },
+    {
+     "t": "7–10 s",
+     "texte": "Sans appli à télécharger."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Règle, regarde, cours. Lien en bio."
+    }
+   ],
+   "legende": "Trace ta boucle gratuite : lien en bio.\n\nTraceo trace ton parcours de course à pied depuis chez toi, dans le navigateur de ton téléphone, sans appli à télécharger et sans compte pour ta première sortie. Footing de 2 à 42 km.\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Ta première boucle de running se trace sans compte ni appli #running",
+   "pourquoi": "Lève la première barrière à l'essai (compte, téléchargement) avec un fait produit exact.",
+   "note_accroche": 36.3
+  }
+ ]
+}
