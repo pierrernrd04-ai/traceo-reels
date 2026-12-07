@@ -32,3 +32,10 @@ Semaine du 02/11 : 2 Reels parus (w01 06/11, w03 07/11, Metricool), rythme de 4 
 Semaine du 09/11 : toutes les publications Instagram futures de novembre sont en brouillon dans Metricool (recréées le 09/11 13:41) : aucun Reel ne partira tant que Pierre ne les repasse pas en programmé ou que vidIQ n'est pas reconnecté. YouTube : m1109 programmé mar 10/11 18:00.
 Stock Instagram ni paru ni programmé : m1109-excuses-lundi (en tête), m1102, m1101, m1031, m1030, m1029, m1028, m1027, m1024, m1021, m1020, m1019, x01, w3-01.
 Bloquant : reconnecter vidIQ dans Claude pour la publication Instagram gratuite.
+
+## Vérification du pilote (lun. 07/12, ig-plan)
+Semaine du 30/11 : 0 Reel paru (vidIQ absent, brouillons Metricool), rythme de 4 non tenu. YouTube : un Short par jour du 01 au 07/12 (m1130 à m1206).
+Semaine du 07/12 : rien de programmé sur Instagram ; Pierre a créé le 07/12 des brouillons Reels pour les 14 au 23/12 (10 h) et deux Shorts (16 et 18/12), qui ne partiront que s'il les repasse en programmé. YouTube : m1206 lun 07/12 et m1207 mar 08/12 à 18:00.
+Format : 7 jours de suite sur la même mécanique « Stop au même… » ; le menu du 08/12 garde l'ordre négatif en n°1 mais varie les suivants (démo, échéance, liste, duel).
+Stock Instagram ni paru ni programmé : m1207-stop-pate-de-maisons (en tête), m1206 à m1201, m1130, m1116, m1112, m1111, m1110, m1109, m1102, m1101, m1031 à m1027, m1024, m1021, m1020, m1019, x01, w3-01.
+Bloquant : reconnecter vidIQ dans Claude pour la publication Instagram gratuite.
