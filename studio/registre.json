@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06",
+ "maj": "2026-12-07",
  "videos": [
   {
    "id": "v01-meme-endroit",
@@ -857,7 +857,8 @@
     "date": "2026-12-06 18:00",
     "metricool_id": 455541979,
     "titre": "Stop au même tour du lac : règle 10 km de running en boucle #running",
-    "statut": "programmé (pilote)"
+    "statut": "publié 06/12 18:00 (Yzu-cjcLU5U)",
+    "url": "https://www.youtube.com/shorts/Yzu-cjcLU5U"
    },
    "pinterest": null
   },
@@ -874,8 +875,26 @@
    "legende_instagram": "Envoie-le à celui qui enchaîne les tours de stade le dimanche.\n\nRègle une distance de 2 à 42 km : Traceo trace ton parcours de course à pied en boucle depuis chez toi, par des rues que tu n'as jamais courues, et te ramène au départ. Ta sortie longue du dimanche sort du stade. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
    "titre_youtube": "Stop aux 30 tours de stade : règle 12 km de running en boucle #running",
    "publication": {
-    "youtube": "programmé 2026-12-07 18:00 (Metricool id 456549370, pilote)",
+    "youtube": "programmé 2026-12-07 18:00 (Metricool id 456549370, pilote ; en attente au relevé de 17 h 15)",
     "instagram": "en attente (vidIQ absent)"
+   },
+   "resultats": {}
+  },
+  {
+   "id": "m1207-stop-pate-de-maisons",
+   "fichier": "traceo-m1207-stop-pate-de-maisons.mp4",
+   "url": "https://raw.githubusercontent.com/pierrernrd04-ai/traceo-reels/main/traceo-m1207-stop-pate-de-maisons.mp4",
+   "angle": "Menu du 07/12, s01 (rang 1, aucun choix de Pierre) : « Stop au pâté de maisons » (le coureur tourne autour du même pâté, tampon STOP, je règle 25 min, la boucle neuve sort, retour à ta porte)",
+   "menu": "2026-12-07/s01",
+   "format": "1080x1920, 13 s, moteur short-editing, Roboto 800, papier béton clair #E8E6E1, encre anthracite #1C1F26, accent framboise #C8326B, composant HTML carte-pate (pâtés de maisons, tampon STOP, durée 25 min, boucle neuve, retour à ta porte), lit « filature »",
+   "accroche_note": 78.9,
+   "accroche_retenue": "Stop au même pâté de maisons. Règle 25 minutes, regarde. (5 variantes testées, celle du menu reste la meilleure)",
+   "controles": "contrôle visuel carte-pate-sheet.jpg (îlots trop pâles, assombris) + contact.jpg + 3 images du MP4 final OK ; QC h264 1080x1920, 13,0 s, -14,1 LUFS, true peak -1,3 dBTP ; caption.py : REVIEW (appel à l'action français non reconnu) ; detect.py 63,6 (légende) et 61,7 (description YouTube)",
+   "legende_instagram": "Envoie-le à celui qui tourne autour du même pâté de maisons chaque lundi.\n\nRègle une durée de 10 minutes à 4 heures : Traceo trace ton parcours de course à pied en boucle depuis chez toi, par des rues que tu n'as jamais courues, et te ramène au départ. Ton footing du lundi change de quartier. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Stop au même pâté de maisons : règle 25 minutes de running #running",
+   "publication": {
+    "youtube": "programmé 2026-12-08 18:00 (Metricool id 458008200, pilote)",
+    "instagram": "en attente (vidIQ à reconnecter)"
    },
    "resultats": {}
   }
@@ -1582,10 +1601,48 @@
    ],
    "reperage": "Metricool : aucun concurrent configuré (IGCR vide) ; vidIQ : connecteur absent",
    "menu_demain": "studio/menus/2026-12-07.json (11 scripts)"
+  },
+  {
+   "date": "2026-12-07 (pilote 17 h 10, lundi)",
+   "mesure": "IG 28 j : aucun Reel dans la fenêtre. YT (YTEV02) : 10 vues le 04/12, rien remonté depuis ; abonnés 3. m1205 publié sur YouTube le 06/12 (Yzu-cjcLU5U) ; m1206 part ce soir 18:00. Semaine du 30/11 : 0 vue IG, 45 vues YT.",
+   "alerte": "vidIQ à reconnecter dans Claude : aucune publication Instagram possible depuis le 07/11.",
+   "menu": "pas de choix de Pierre → rang 1 s01 « Stop au pâté de maisons » → traceo-m1207-stop-pate-de-maisons.mp4 ; Instagram non publié (vidIQ) ; YouTube programmé 08/12 18:00",
+   "garder": "aucun (pas de choix)",
+   "crees": 1,
+   "stock_ig": [
+    "m1207-stop-pate-de-maisons",
+    "m1206-stop-tours-stade",
+    "m1205-stop-meme-lac",
+    "m1204-stop-meme-quai",
+    "m1203-stop-allers-retours",
+    "m1202-stop-meme-parc",
+    "m1201-stop-meme-tour",
+    "m1130-18h-deja-nuit",
+    "m1116-lundi-18h30",
+    "m1112-vendredi-13",
+    "m1111-3-niveaux-jeudi",
+    "m1110-11-novembre",
+    "m1109-excuses-lundi",
+    "m1102-tour-du-lundi",
+    "m1101-5km-ou-30min",
+    "m1031-je-tape-2-km",
+    "m1030-chauffe-10s",
+    "m1029-40-minutes",
+    "m1028-le-vrai-plus-dur",
+    "m1027-une-autre-rue",
+    "m1024-mode-nuit",
+    "m1021-meme-6-km",
+    "m1020-le-diamant",
+    "m1019-demain-pas-ici",
+    "x01-meme-tour",
+    "w3-01-niveaux"
+   ],
+   "reperage": "Metricool : aucun concurrent configuré (IGCR vide) ; vidIQ : connecteur à reconnecter",
+   "menu_demain": "studio/menus/2026-12-08.json (11 scripts, mécaniques variées : ordre négatif en n°1, puis démo, échéance 21/12, liste, duel…)"
   }
  ],
  "analyse": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "score": "(partages + 0,8 × enreg. + 0,5 × comm.) / 1000 comptes atteints, départagé par le taux >3 s",
   "top": [
    {
@@ -1627,20 +1684,21 @@
     ">3s": 15.8
    }
   ],
-  "note": "Relevé du 06/12 : aucun Reel IG dans les 28 jours (le dernier, w03 du 07/11, sort de la fenêtre). Top et flop inchangés. YouTube (YTEV02) : 36 vues le 25/11, 28 le 26/11, 13 le 30/11, 9 le 01/12, 8 le 02/12, 5 le 03/12, rien remonté après. Abonnés YT (YTEV01) : 3.",
+  "note": "Relevé du 07/12 : aucun Reel IG dans les 28 jours (dernier paru le 07/11). Top et flop inchangés. YouTube (YTEV02, vues/jour de la chaîne) : 13 le 30/11, 9 le 01/12, 8 le 02/12, 5 le 03/12, 10 le 04/12, rien remonté pour 05 et 06/12. Abonnés YT (YTEV01) : 3.",
   "audit_lundi_26_10": "ig-audit : 26 Reels du 09 au 17/10, médiane ≈ 266 vues. Le taux >3 s sépare top et flop (gaming 44,6 %, « 10 000 pas » 50 %, « Graphique » 47,3 % contre 12 à 16 % pour « Courir le soir », « Météo », « Départ : canapé »). Refaire : humour complice et démonstration d'une fonction. Arrêter : ambiance/voyage sans fonction montrée. n=26, signaux faibles (0 à 2 partages par Reel).",
   "audit_lundi_02_11": "ig-audit : rien de neuf à auditer (0 Reel paru depuis le 17/10, 26 Reels du 09 au 17/10). Conclusions du 26/10 maintenues : refaire humour complice et démo d'une fonction ; arrêter ambiance sans fonction montrée. Blocage principal : aucune publication Instagram possible (vidIQ absent, Metricool plein).",
   "audit_lundi_16_11": "ig-audit : rien de neuf à auditer (0 Reel paru depuis le 07/11). Conclusions du 26/10 maintenues. YouTube porte seul la croissance : 2 026 vues en 13 jours. Blocage principal : publication Instagram impossible (vidIQ à reconnecter).",
-  "audit_lundi_30_11": "ig-audit : rien de neuf à auditer (0 Reel paru depuis le 07/11). Conclusions du 26/10 maintenues : humour complice et démo d'une fonction. YouTube porte seul la croissance (5 199 vues du 01 au 24/11). Blocage principal : publication Instagram impossible (vidIQ à reconnecter)."
+  "audit_lundi_30_11": "ig-audit : rien de neuf à auditer (0 Reel paru depuis le 07/11). Conclusions du 26/10 maintenues : humour complice et démo d'une fonction. YouTube porte seul la croissance (5 199 vues du 01 au 24/11). Blocage principal : publication Instagram impossible (vidIQ à reconnecter).",
+  "audit_lundi_07_12": "ig-audit : rien à auditer sur Instagram (0 Reel paru depuis le 07/11, un mois). Semaine du 30/11 : 0 vue IG, 45 vues YouTube (30/11 au 04/12 remontés) pour 7 Shorts « stop au même… » ; signal faible, la formule ne décolle pas sur YouTube (de 13 à 5 vues/jour). Refaire : démo d'une fonction (mode nuit, guidage vocal) et duel gauche/droite, que Pierre a remis en brouillon. Arrêter : enchaîner la même mécanique 7 jours de suite. Blocage principal inchangé : publication Instagram (vidIQ à reconnecter)."
  },
  "veille": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "metricool": "aucun concurrent Instagram configuré (IGCR vide)",
-  "vidiq": "sautée : connecteur vidIQ absent de la session"
+  "vidiq": "sautée : connecteur vidIQ à reconnecter (absent de la session)"
  },
  "metricool_quota": {
   "2026-10": "dépassé : Metricool refuse les publications (« account limit reached », v03 du 21/10). Ne rien ajouter.",
   "2026-11": "16/20 au 30/11 : IG 06 et 07/11, YT 01 à 08, 10 à 13 et 17/11 (publiés), YT 30/11 m1031 (programmé).",
-  "2026-12": "8/20 au 06/12 : YT 01/12 m1130, 02/12 m1201, 03/12 m1202, 04/12 m1203, 05/12 m1204 (publiés), YT 06/12 m1205 et 07/12 m1206 (programmés, pilote). Brouillons créés par Pierre le 30/11 (IG 02 au 10/12, YT 02 et 07/12) : non comptés tant qu'ils restent en brouillon."
+  "2026-12": "8/20 au 07/12 : YT 01/12 m1130, 02/12 m1201, 03/12 m1202, 04/12 m1203, 05/12 m1204, 06/12 m1205 (publiés), YT 07/12 m1206 et 08/12 m1207 (programmés, pilote). Recompté le 07/12 avec getScheduledPosts (le relevé du 06/12 indiquait 8/20 pour 7 publications). Brouillons créés par Pierre le 07/12 (IG 14 au 23/12, YT 16 et 18/12) : non comptés tant qu'ils restent en brouillon."
  }
 }
