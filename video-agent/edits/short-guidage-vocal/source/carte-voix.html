@@ -1,0 +1,62 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;width:900px;height:900px;overflow:hidden;background:#1B1830}
+  #card{position:absolute;inset:0;border-radius:56px;overflow:hidden;background:#252141;border:4px solid #423B6B;box-sizing:border-box}
+  #card>svg{position:absolute;inset:0}
+  .pill{position:absolute;font-family:"TeX Gyre Heros";font-weight:700;border-radius:40px;padding:12px 30px;font-size:44px;white-space:nowrap}
+  #day{left:50%;top:34px;transform:translateX(-50%);background:#EFEAF7;color:#1B1830}
+  #dur{left:36px;top:34px;background:#EFEAF7;color:#1B1830;display:flex;gap:16px}
+  #dur b{color:#6B4FD8}
+  #ok{right:36px;top:34px;background:#3CC79A;color:#07211A}
+  #voix{right:36px;bottom:36px;background:#4AA6D8;color:#071C2A;display:flex;gap:14px;align-items:center}
+  .bulle{position:absolute;font-family:"TeX Gyre Heros";font-weight:700;font-size:46px;background:#B69CFF;color:#1B1830;border-radius:30px;padding:16px 30px;white-space:nowrap;display:flex;gap:16px;align-items:center}
+  .bulle:after{content:"";position:absolute;left:40px;bottom:-22px;border:12px solid transparent;border-top:14px solid #B69CFF;border-left:16px solid #B69CFF}
+  .ondes{display:inline-flex;gap:6px;align-items:center;height:40px}
+  .ondes i{display:block;width:7px;border-radius:4px;background:currentColor}
+</style></head>
+<body><div id="card">
+<svg width="900" height="900" viewBox="0 0 900 900">
+  <g id="blocks" fill="#2F2A52"></g>
+  <g id="roads" stroke="#3E3868" stroke-width="30" fill="none" stroke-linecap="round"></g>
+  <path id="glow" fill="none" stroke="#3CC79A" stroke-width="44" stroke-linejoin="round" stroke-linecap="round" opacity="0"/>
+  <path id="loop" fill="none" stroke="#3CC79A" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle id="runner" r="18" fill="#FFFFFF" stroke="#1B1830" stroke-width="7" cx="-50" cy="-50"/>
+  <g id="door"><circle cx="450" cy="770" r="30" fill="#B69CFF"/><circle cx="450" cy="770" r="12" fill="#1B1830"/></g>
+</svg>
+<div class="pill" id="day">Mercredi 19 h</div>
+<div class="pill" id="dur"><span>Distance</span><b id="km">0 km</b></div>
+<div class="pill" id="ok">Tracée ✓</div>
+<div class="bulle" id="b1"><span class="ondes" id="w1"><i></i><i></i><i></i><i></i></span>Tourne à droite</div>
+<div class="bulle" id="b2"><span class="ondes" id="w2"><i></i><i></i><i></i><i></i></span>Continue tout droit</div>
+<div class="pill" id="voix"><span class="ondes" id="w3"><i></i><i></i><i></i><i></i></span>Guidage vocal</div>
+</div>
+<script>
+const S=(x,w)=>x<=0?0:1-(1+w*x)*Math.exp(-w*x);
+const NS='http://www.w3.org/2000/svg';
+const g=document.getElementById('blocks'), rd=document.getElementById('roads');
+for(let x=-60;x<900;x+=170){for(let y=-60;y<900;y+=170){const r=document.createElementNS(NS,'rect');r.setAttribute('x',x+17);r.setAttribute('y',y+17);r.setAttribute('width',136);r.setAttribute('height',136);r.setAttribute('rx',12);g.appendChild(r);}}
+[110,280,450,620,790].forEach(v=>{[['M',v,0,'L',v,900],['M',0,v,'L',900,v]].forEach(a=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',a.join(' '));rd.appendChild(p);});});
+const NEW='M450 770 L450 620 L620 620 L620 450 L790 450 L790 280 L620 280 L620 160 L280 160 L280 280 L110 280 L110 450 L280 450 L280 620 L110 620 L110 770 L450 770';
+const loop=document.getElementById('loop'), glow=document.getElementById('glow');
+loop.setAttribute('d',NEW); glow.setAttribute('d',NEW);
+const L=loop.getTotalLength();
+loop.style.strokeDasharray=L; glow.style.strokeDasharray=L;
+const show=(id,a,dy,base)=>{const e=document.getElementById(id);e.style.opacity=a;e.style.transform=(base||'')+` translateY(${(1-a)*dy}px)`;};
+const wave=(id,t)=>{[...document.getElementById(id).children].forEach((b,i)=>{b.style.height=(12+26*Math.abs(Math.sin(t*9+i*1.3)))+'px';});};
+window.setT=function(t){
+  document.getElementById('card').style.opacity=S(t,10);
+  show('day',S(t-0.05,9)*(1-S(t-0.6,12)),-24,'translateX(-50%)');
+  show('dur',S(t-0.95,8),-24);
+  document.getElementById('km').textContent=Math.round(8*Math.min(1,Math.max(0,(t-1.0)/0.6)))+' km';
+  const k=Math.min(1,S(t-1.6,1.8)*1.02); loop.style.strokeDashoffset=L*(1-k); glow.style.strokeDashoffset=L*(1-k);
+  const c=S(t-3.0,7); glow.setAttribute('opacity',0.25*c); show('ok',c,-24);
+  const r=document.getElementById('runner');
+  if(t>3.2){const f=Math.min(1,(t-3.2)/3.6);const p=loop.getPointAtLength(L*f);r.setAttribute('cx',p.x);r.setAttribute('cy',p.y);} else {r.setAttribute('cx',-50);r.setAttribute('cy',-50);}
+  show('voix',S(t-3.2,8),24);
+  const b1=document.getElementById('b1'); b1.style.left='300px'; b1.style.top='330px'; show('b1',S(t-3.5,9)*(1-S(t-4.9,10)),20);
+  const b2=document.getElementById('b2'); b2.style.left='190px'; b2.style.top='330px'; show('b2',S(t-5.1,9)*(1-S(t-6.6,10)),20);
+  wave('w1',t); wave('w2',t); wave('w3',t);
+};
+window.setT(0);
+</script></body></html>
