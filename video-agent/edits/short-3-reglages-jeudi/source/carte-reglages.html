@@ -1,0 +1,84 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;width:900px;height:900px;overflow:hidden;background:#F1E9DC}
+  #card{position:absolute;inset:0;border-radius:56px;overflow:hidden;border:4px solid #CDBFA8;box-sizing:border-box}
+  #card>svg{position:absolute;inset:0}
+  .pill{position:absolute;font-family:"Gillius ADF";font-weight:700;border-radius:40px;padding:12px 30px;font-size:44px;white-space:nowrap}
+  #step{left:50%;top:34px;transform:translateX(-50%);background:#2A2320;color:#F1E9DC}
+  #seg{left:36px;top:120px;background:#FFFFFF;color:#2A2320;display:flex;gap:0;padding:8px;border:3px solid #2A2320}
+  #seg span{padding:6px 22px;border-radius:30px}
+  #seg .on{background:#D9622B;color:#FFFFFF}
+  #val{right:36px;top:124px;background:#2A2320;color:#F1E9DC}
+  #nuit{left:36px;top:120px;background:#FFFFFF;color:#2A2320;display:flex;gap:20px;align-items:center;border:3px solid #2A2320}
+  #sw{width:96px;height:52px;border-radius:30px;background:#CDBFA8;position:relative}
+  #knob{position:absolute;top:6px;left:6px;width:40px;height:40px;border-radius:50%;background:#FFFFFF}
+  #exp{position:absolute;left:50%;top:120px;transform:translateX(-50%);display:flex;gap:18px}
+  #exp div{font-family:"Gillius ADF";font-weight:700;font-size:44px;border-radius:30px;padding:14px 30px;background:#3B332E;color:#F1E9DC;border:3px solid #6B5E55;white-space:nowrap}
+  #exp div.go{background:#D9622B;border-color:#D9622B;color:#FFFFFF}
+  #ok{left:36px;top:196px;background:#3CC79A;color:#07211A}
+</style></head>
+<body><div id="card">
+<svg width="900" height="900" viewBox="0 0 900 900">
+  <rect id="bg" x="0" y="0" width="900" height="900" fill="#E7DCCB"/>
+  <g id="blocks"></g>
+  <g id="roads" fill="none" stroke-width="30" stroke-linecap="round"></g>
+  <path id="glow" fill="none" stroke="#3CC79A" stroke-width="44" stroke-linejoin="round" stroke-linecap="round" opacity="0"/>
+  <path id="loop" fill="none" stroke="#3CC79A" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="door"><circle cx="450" cy="790" r="30" fill="#4AA6D8"/><circle cx="450" cy="790" r="12" fill="#FFFFFF"/></g>
+</svg>
+<div class="pill" id="step">Réglage 1 / 3</div>
+<div class="pill" id="seg"><span id="sD" class="on">Distance</span><span id="sT">Durée</span></div>
+<div class="pill" id="val">0 km</div>
+<div class="pill" id="nuit"><span>Mode nuit</span><div id="sw"><div id="knob"></div></div></div>
+<div class="pill" id="ok">Exportée ✓</div>
+<div id="exp"><div id="e1">Strava</div><div id="e2">Garmin</div><div id="e3">GPX</div></div>
+</div>
+<script>
+const S=(x,w)=>x<=0?0:1-(1+w*x)*Math.exp(-w*x);
+const NS='http://www.w3.org/2000/svg';
+const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const mix=(a,b,k)=>{const A=hx(a),B=hx(b);return 'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*k)).join(',')+')';};
+const g=document.getElementById('blocks'), rd=document.getElementById('roads');
+const rects=[];
+for(let x=-60;x<900;x+=170){for(let y=-60;y<900;y+=170){const r=document.createElementNS(NS,'rect');r.setAttribute('x',x+17);r.setAttribute('y',y+17);r.setAttribute('width',136);r.setAttribute('height',136);r.setAttribute('rx',12);g.appendChild(r);rects.push(r);}}
+const roads=[];
+[110,280,450,620,790].forEach(v=>{[['M',v,0,'L',v,900],['M',0,v,'L',900,v]].forEach(a=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',a.join(' '));rd.appendChild(p);roads.push(p);});});
+const NEW='M450 790 L620 790 L620 620 L790 620 L790 450 L620 450 L620 280 L280 280 L280 450 L110 450 L110 620 L280 620 L280 790 L450 790';
+const loop=document.getElementById('loop'), glow=document.getElementById('glow');
+loop.setAttribute('d',NEW); glow.setAttribute('d',NEW);
+const L=loop.getTotalLength();
+loop.style.strokeDasharray=L; glow.style.strokeDasharray=L;
+const show=(id,a,dy,base)=>{const e=document.getElementById(id);e.style.opacity=a;e.style.transform=(base||'')+` translateY(${(1-a)*dy}px)`;};
+window.setT=function(t){
+  document.getElementById('card').style.opacity=S(t,10);
+  // step label
+  const st=document.getElementById('step');
+  st.textContent = t<3.0 ? 'Réglage 1 / 3' : (t<5.0 ? 'Réglage 2 / 3' : 'Réglage 3 / 3');
+  show('step',S(t-0.05,9),-24,'translateX(-50%)');
+  // réglage 1 : distance ou durée
+  const a1=S(t-0.4,8)*(1-S(t-2.9,12));
+  show('seg',a1,-24); show('val',a1,-24);
+  const dur = t>1.9; // bascule vers durée
+  document.getElementById('sD').className = dur?'':'on';
+  document.getElementById('sT').className = dur?'on':'';
+  document.getElementById('val').textContent = dur ? Math.round(10+25*Math.min(1,Math.max(0,(t-1.95)/0.5)))+' min' : Math.round(2+4*Math.min(1,Math.max(0,(t-0.6)/0.6)))+' km';
+  const k=Math.min(1,S(t-0.9,2.2)*1.02); loop.style.strokeDashoffset=L*(1-k); glow.style.strokeDashoffset=L*(1-k);
+  glow.setAttribute('opacity',0.25*S(t-2.2,6));
+  // réglage 2 : mode nuit
+  const a2=S(t-3.0,8)*(1-S(t-4.9,12));
+  show('nuit',a2,-24);
+  const n=S(t-3.4,7);
+  document.getElementById('knob').style.left=(6+44*n)+'px';
+  document.getElementById('sw').style.background=mix('#CDBFA8','#D9622B',n);
+  document.getElementById('bg').setAttribute('fill',mix('#E7DCCB','#14181F',n));
+  rects.forEach(r=>r.setAttribute('fill',mix('#D6C8B2','#1F2530',n)));
+  roads.forEach(r=>r.setAttribute('stroke',mix('#F7F1E6','#39414F',n)));
+  // réglage 3 : export
+  show('exp',S(t-5.1,8),24,'translateX(-50%)');
+  const go=t>5.7;
+  document.getElementById('e2').className = go?'go':'';
+  show('ok',S(t-5.8,9),-24);
+};
+window.setT(0);
+</script></body></html>
