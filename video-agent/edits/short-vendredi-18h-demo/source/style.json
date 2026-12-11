@@ -1,0 +1,51 @@
+{
+ "captions": {
+  "style": "rise",
+  "size": 82,
+  "straddle": true
+ },
+ "paper": {
+  "grain": 1.0,
+  "tooth": 0.9,
+  "depth": 1.4,
+  "logos": "flat"
+ },
+ "layout": {
+  "frame": true,
+  "seam": 1160
+ },
+ "display": {
+  "font": "Gelasio",
+  "weight": 700,
+  "text": "Gelasio",
+  "title": "ink",
+  "flat": true
+ },
+ "font": {
+  "family": "Gelasio"
+ },
+ "grade": true,
+ "version": 1,
+ "name": "default",
+ "creator": {
+  "name": "Traceo",
+  "handle": "@traceo.io",
+  "lang": "fr",
+  "niche": "Course à pied : une boucle neuve à chaque sortie, depuis chez toi, coureurs amateurs en France 20-45 ans",
+  "cta": {
+   "sub": "Une boucle neuve à chaque sortie",
+   "button": "S'abonner",
+   "done": "Abonné"
+  }
+ },
+ "colors": {
+  "paper": "#F6E3C8",
+  "ink": "#1D2433",
+  "accent": "#C8452F"
+ },
+ "notes": [
+  "Tutoiement",
+  "Jamais de chiffres d'utilisateurs ni de témoignages inventés",
+  "Faits produit : uniquement ceux de studio/PILOTE.md section 2"
+ ]
+}
