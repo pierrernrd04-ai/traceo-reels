@@ -1,0 +1,81 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;width:900px;height:900px;overflow:hidden;background:#E3EBF0}
+  #card{position:absolute;inset:0;border-radius:56px;overflow:hidden;border:4px solid #BFCCD6;box-sizing:border-box}
+  #card>svg{position:absolute;inset:0}
+  .pill{position:absolute;font-family:"Liberation Sans";font-weight:700;border-radius:40px;padding:12px 30px;font-size:44px;white-space:nowrap}
+  #when{left:36px;top:34px;background:#172636;color:#E3EBF0}
+  #dur{right:36px;top:34px;background:#FFFFFF;color:#172636;border:3px solid #172636}
+  #cmp{left:50%;top:126px;transform:translateX(-50%);background:#B86E12;color:#FFFFFF}
+  #keep{left:50%;top:126px;transform:translateX(-50%);background:#3CC79A;color:#07211A}
+  #home{left:50%;top:126px;transform:translateX(-50%);background:#4AA6D8;color:#FFFFFF}
+  .tag{position:absolute;font-family:"Liberation Sans";font-weight:700;font-size:40px;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#FFFFFF}
+</style></head>
+<body><div id="card">
+<svg width="900" height="900" viewBox="0 0 900 900">
+  <rect x="0" y="0" width="900" height="900" fill="#D6E1E8"/>
+  <g id="blocks" fill="#C3D2DC"></g>
+  <g id="roads" fill="none" stroke="#F5F8FA" stroke-width="30" stroke-linecap="round"></g>
+  <path id="pA" fill="none" stroke="#4AA6D8" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="pB" fill="none" stroke="#172636" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+  <path id="glow" fill="none" stroke="#3CC79A" stroke-width="44" stroke-linejoin="round" stroke-linecap="round" opacity="0"/>
+  <path id="pC" fill="none" stroke="#3CC79A" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle id="runner" r="20" fill="#B86E12" stroke="#FFFFFF" stroke-width="6" opacity="0"/>
+  <g id="door"><circle cx="450" cy="790" r="30" fill="#172636"/><circle cx="450" cy="790" r="12" fill="#E3EBF0"/></g>
+</svg>
+<div class="pill" id="when">Samedi 09:00</div>
+<div class="pill" id="dur">1 h 30</div>
+<div class="pill" id="cmp">Comparaison…</div>
+<div class="pill" id="keep">Le plus de rues nouvelles ✓</div>
+<div class="pill" id="home">Retour à ta porte</div>
+<div class="tag" id="tA" style="left:758px;top:673px;background:#4AA6D8">A</div>
+<div class="tag" id="tB" style="left:78px;top:668px;background:#172636">B</div>
+<div class="tag" id="tC" style="left:758px;top:248px;background:#3CC79A;color:#07211A">C</div>
+</div>
+<script>
+const S=(x,w)=>x<=0?0:1-(1+w*x)*Math.exp(-w*x);
+const NS='http://www.w3.org/2000/svg';
+const g=document.getElementById('blocks'), rd=document.getElementById('roads');
+for(let x=-60;x<900;x+=170){for(let y=-60;y<900;y+=170){const r=document.createElementNS(NS,'rect');r.setAttribute('x',x+17);r.setAttribute('y',y+17);r.setAttribute('width',136);r.setAttribute('height',136);r.setAttribute('rx',12);g.appendChild(r);}}
+[110,280,450,620,790].forEach(v=>{[['M',v,0,'L',v,900],['M',0,v,'L',900,v]].forEach(a=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',a.join(' '));rd.appendChild(p);});});
+const P={
+  pA:'M450 790 L790 790 L790 450 L450 450 L450 790',
+  pB:'M450 790 L110 790 L110 620 L280 620 L280 450 L450 450 L450 790',
+  pC:'M450 790 L620 790 L620 620 L790 620 L790 110 L450 110 L450 280 L280 280 L280 110 L110 110 L110 620 L280 620 L280 790 L450 790'
+};
+const len={};
+for(const id in P){const e=document.getElementById(id);e.setAttribute('d',P[id]);len[id]=e.getTotalLength();e.style.strokeDasharray=len[id];}
+const glow=document.getElementById('glow'); glow.setAttribute('d',P.pC); glow.style.strokeDasharray=len.pC;
+const pC=document.getElementById('pC');
+const show=(id,a,dy,base)=>{const e=document.getElementById(id);e.style.opacity=a;e.style.transform=(base||'')+` translateY(${(1-a)*dy}px)`;};
+const clamp=x=>Math.max(0,Math.min(1,x));
+window.setT=function(t){
+  document.getElementById('card').style.opacity=S(t,10);
+  show('when',S(t-0.05,9),-24); show('dur',S(t-0.25,9),-24);
+  // 1. trois itinéraires tracés en même temps
+  const d=clamp(S(t-0.5,2.6)*1.03);
+  for(const id of ['pA','pB','pC']){document.getElementById(id).style.strokeDashoffset=len[id]*(1-d);}
+  glow.style.strokeDashoffset=len.pC*(1-d);
+  show('cmp',S(t-0.5,9)*(1-S(t-2.9,12)),-24,'translateX(-50%)');
+  const tags=S(t-1.6,8);
+  // 2. on garde C
+  const drop=S(t-3.0,7);
+  document.getElementById('pA').style.opacity=1-0.88*drop;
+  document.getElementById('pB').style.opacity=1-0.88*drop;
+  document.getElementById('tA').style.opacity=tags*(1-drop);
+  document.getElementById('tB').style.opacity=tags*(1-drop);
+  document.getElementById('tC').style.opacity=tags;
+  pC.setAttribute('stroke-width',16+6*drop);
+  glow.setAttribute('opacity',0.3*drop);
+  show('keep',S(t-3.1,9)*(1-S(t-4.9,12)),-24,'translateX(-50%)');
+  // 3. le coureur fait la boucle et revient à la porte
+  const r=document.getElementById('runner');
+  const k=clamp((t-5.0)/1.7); const e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+  const pt=pC.getPointAtLength(len.pC*e);
+  r.setAttribute('cx',pt.x); r.setAttribute('cy',pt.y);
+  r.setAttribute('opacity',S(t-4.95,12));
+  show('home',S(t-5.0,9),-24,'translateX(-50%)');
+};
+window.setT(0);
+</script></body></html>
