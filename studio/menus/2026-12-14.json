@@ -1,0 +1,367 @@
+{
+ "date": "2026-12-14",
+ "genere": "2026-12-13T17:40:00+01:00",
+ "note": "Sans choix de ta part avant 17 h 10, je prends le n°1. Lundi : « Stop au même footing » (meilleure accroche, 78,9) en n°1, démo mode nuit en n°2, compte à rebours avant Noël en n°3. Instagram : le connecteur vidIQ doit être reconnecté dans Claude. YouTube : la vidéo choisie part le lendemain à 18:00 (quota Metricool de décembre : 14/20).",
+ "scripts": [
+  {
+   "id": "s01",
+   "rang": 1,
+   "titre": "Stop au footing du lundi",
+   "mecanique": "Negative Command (#2)",
+   "duree": 13,
+   "accroche": "Stop au même footing du lundi soir. Règle 6 km ailleurs.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Stop au même footing du lundi soir."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "Règle 6 km."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Ta boucle sort par des rues jamais courues."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Retour à ta porte. Lien en bio."
+    }
+   ],
+   "legende": "Envoie-le à celui qui recommence la semaine par le même tour.\n\nRègle une distance de 2 à 42 km : Traceo trace ton parcours de course à pied en boucle depuis chez toi, par des rues que tu n'as jamais courues, et te ramène au départ. Ton footing du lundi change de quartier. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Stop au même footing du lundi : 6 km de running par des rues neuves #running",
+   "pourquoi": "Meilleure accroche du jour (78,9). La série « Stop au même… » a tourné sur YouTube du 02 au 09/12 ; c'est la mécanique la mieux notée par hookscore.",
+   "note_accroche": 78.9
+  },
+  {
+   "id": "s02",
+   "rang": 2,
+   "titre": "Lundi 19 h, mode nuit",
+   "mecanique": "Cold Open Demo (#18)",
+   "duree": 13,
+   "accroche": "Lundi 19 h, nuit noire. Règle 35 minutes, regarde la carte.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Lundi 19 h, nuit noire. Règle 35 minutes."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "Mode nuit : la carte passe en contraste."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Ta boucle sort en 10 secondes environ."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Retour à ta porte. Lien en bio."
+    }
+   ],
+   "legende": "Trace ta boucle gratuite : lien en bio.\n\nRègle une durée de 10 min à 4 h : Traceo trace ton parcours de course à pied en boucle depuis chez toi, avec une carte contrastée et un mode nuit pour courir le soir en hiver. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Lundi 19 h : 35 minutes de running en mode nuit #running",
+   "pourquoi": "Démo d'une fonction : le Reel « Niveau 1/2 » (démo + humour) reste le plus vu du compte avec 312 vues et 44,1 % de vue >3 s.",
+   "note_accroche": 50.6
+  },
+  {
+   "id": "s03",
+   "rang": 3,
+   "titre": "Plus que 11 jours avant Noël",
+   "mecanique": "The Deadline (#19)",
+   "duree": 14,
+   "accroche": "Plus que 11 jours avant Noël. Trace ta boucle de lundi ce soir.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Plus que 11 jours avant Noël."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "Trace ta boucle de lundi ce soir."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Des rues que tu n'as jamais courues, depuis chez toi."
+    },
+    {
+     "t": "10–14 s",
+     "texte": "Retour à ta porte. Lien en bio."
+    }
+   ],
+   "legende": "Enregistre-le pour tes sorties d'ici Noël.\n\nChoisis une distance ou une durée : Traceo trace ton parcours de course à pied en boucle depuis chez toi, par des rues neuves, et te ramène au départ. Ton running de décembre change de rues. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Plus que 11 jours avant Noël : ta boucle de running de lundi #running",
+   "pourquoi": "Date réelle (14/12, 11 jours avant le 25). Deuxième accroche du jour (58,5).",
+   "note_accroche": 58.5
+  },
+  {
+   "id": "s04",
+   "rang": 4,
+   "titre": "5 km ou 30 minutes ?",
+   "mecanique": "Head To Head (#17)",
+   "duree": 13,
+   "accroche": "Lundi soir : 5 km ou 30 minutes ? Tu règles quoi ?",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Lundi soir : 5 km ou 30 minutes ?"
+    },
+    {
+     "t": "3–7 s",
+     "texte": "Traceo trace les deux : distance ou durée."
+    },
+    {
+     "t": "7–10 s",
+     "texte": "2 à 42 km, ou 10 min à 4 h."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Dis-moi en commentaire. Lien en bio."
+    }
+   ],
+   "legende": "Commente « km » ou « minutes ».\n\nTraceo trace ton parcours de course à pied en boucle depuis chez toi : règle une distance de 2 à 42 km ou une durée de 10 min à 4 h pour ton footing du lundi. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Lundi soir : 5 km ou 30 minutes de running ? #running",
+   "pourquoi": "Question à deux choix pour faire commenter : les commentaires comptent dans le score de l'étape B.",
+   "note_accroche": 50.6
+  },
+  {
+   "id": "s05",
+   "rang": 5,
+   "titre": "3 réglages du lundi",
+   "mecanique": "Numbered With A Favourite (#11)",
+   "duree": 13,
+   "accroche": "3 réglages pour ton footing du lundi. Le 2e, personne ne l'allume.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "3 réglages pour ton footing du lundi."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "1. Distance ou durée."
+    },
+    {
+     "t": "6–9 s",
+     "texte": "2. Mode nuit."
+    },
+    {
+     "t": "9–13 s",
+     "texte": "3. Guidage vocal. Lien en bio."
+    }
+   ],
+   "legende": "Enregistre-le pour ton footing de lundi soir.\n\nTraceo trace ton parcours de course à pied en boucle depuis chez toi : choisis une distance ou une durée, passe la carte en mode nuit, puis laisse le guidage vocal te mener. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "3 réglages pour ton footing du lundi soir #running",
+   "pourquoi": "Format liste qui pousse à l'enregistrement (0,8 point par enregistrement dans le score).",
+   "note_accroche": 47.8
+  },
+  {
+   "id": "s06",
+   "rang": 6,
+   "titre": "Avant / lundi",
+   "mecanique": "Time Collapse (#5)",
+   "duree": 13,
+   "accroche": "Avant : chercher un parcours sur une carte. Lundi : 10 secondes environ.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Avant : chercher un parcours sur une carte."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "Lundi : 10 secondes environ."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Traceo garde l'itinéraire avec le plus de rues nouvelles."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Retour à ta porte. Lien en bio."
+    }
+   ],
+   "legende": "Trace ta boucle gratuite : lien en bio.\n\nEn 10 secondes environ, Traceo compare plusieurs itinéraires de course à pied et garde celui qui a le plus de rues nouvelles. Ton running du lundi sans chercher. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Avant : chercher un parcours. Lundi : 10 secondes #running",
+   "pourquoi": "Avant / après en deux écrans, mécanique simple à lire sans son.",
+   "note_accroche": 42.0
+  },
+  {
+   "id": "s07",
+   "rang": 7,
+   "titre": "« Pas la tête à chercher »",
+   "mecanique": "The Objection (#12)",
+   "duree": 13,
+   "accroche": "« Lundi, pas la tête à chercher un parcours. » Règle 30 minutes, regarde.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "« Lundi, pas la tête à chercher un parcours. »"
+    },
+    {
+     "t": "3–6 s",
+     "texte": "Règle 30 minutes."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Ta boucle sort par des rues neuves."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Retour à ta porte. Lien en bio."
+    }
+   ],
+   "legende": "Envoie-le à celui qui n'a jamais d'idée de parcours le lundi.\n\nRègle une durée : Traceo trace ton parcours de course à pied en boucle depuis chez toi, par des rues que tu n'as jamais courues. Ton footing du lundi est prêt. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Pas la tête à chercher un parcours lundi ? Règle 30 minutes #running",
+   "pourquoi": "Humour complice sur la reprise du lundi : l'audit d'octobre conseille de refaire l'humour complice.",
+   "note_accroche": 40.6
+  },
+  {
+   "id": "s08",
+   "rang": 8,
+   "titre": "Ta boucle du lundi en néon",
+   "mecanique": "The Reveal (#24)",
+   "duree": 12,
+   "accroche": "Voici ta boucle de lundi, en néon. Regarde-la se tracer.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Voici ta boucle de lundi, en néon."
+    },
+    {
+     "t": "3–7 s",
+     "texte": "Elle se trace depuis chez toi."
+    },
+    {
+     "t": "7–10 s",
+     "texte": "Image néon à partager."
+    },
+    {
+     "t": "10–12 s",
+     "texte": "Lien en bio."
+    }
+   ],
+   "legende": "Enregistre-le et partage ta boucle néon après ta sortie.\n\nTraceo trace ton parcours de course à pied en boucle depuis chez toi et te donne une image néon de ta boucle à partager après ton running. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Ta boucle de running du lundi, en néon #running",
+   "pourquoi": "Visuel fort dès la première image, fonction réelle (image néon à partager).",
+   "note_accroche": 39.2
+  },
+  {
+   "id": "s09",
+   "rang": 9,
+   "titre": "Le même tour, pas ta faute",
+   "mecanique": "Wrong Way, Right Way (#7)",
+   "duree": 13,
+   "accroche": "Tu reprends le lundi par le même tour ? Pas ta faute.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Tu reprends le lundi par le même tour ?"
+    },
+    {
+     "t": "3–6 s",
+     "texte": "Pas ta faute : chercher un parcours, ça prend du temps."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Traceo le trace en 10 secondes environ."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Retour à ta porte. Lien en bio."
+    }
+   ],
+   "legende": "Envoie-le à ton partenaire de footing du lundi.\n\nTraceo trace ton parcours de course à pied en boucle depuis chez toi, par des rues que tu n'as jamais courues, et se souvient des rues déjà proposées. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Le même tour chaque lundi ? Pas ta faute #running",
+   "pourquoi": "Déculpabiliser puis montrer la solution, ton complice.",
+   "note_accroche": 39.2
+  },
+  {
+   "id": "s10",
+   "rang": 10,
+   "titre": "Pique ce réglage",
+   "mecanique": "The Steal (#9)",
+   "duree": 13,
+   "accroche": "Pique ce réglage de lundi soir : 40 minutes, mode nuit, guidage vocal.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Pique ce réglage de lundi soir."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "40 minutes."
+    },
+    {
+     "t": "6–9 s",
+     "texte": "Mode nuit."
+    },
+    {
+     "t": "9–13 s",
+     "texte": "Guidage vocal. Lien en bio."
+    }
+   ],
+   "legende": "Enregistre ce réglage pour lundi soir.\n\nRègle 40 minutes, passe la carte en mode nuit et active le guidage vocal : Traceo trace ton parcours de course à pied en boucle depuis chez toi. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Pique ce réglage de running du lundi soir #running",
+   "pourquoi": "Réglage concret à copier, pousse l'enregistrement.",
+   "note_accroche": 37.6
+  },
+  {
+   "id": "s11",
+   "rang": 11,
+   "titre": "Sans appli à télécharger",
+   "mecanique": "Permission (#20)",
+   "duree": 12,
+   "accroche": "Pas besoin de télécharger une appli pour ton footing de lundi. Regarde.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Pas besoin de télécharger une appli."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "Traceo marche dans le navigateur du téléphone."
+    },
+    {
+     "t": "6–9 s",
+     "texte": "Sans compte pour ta première sortie."
+    },
+    {
+     "t": "9–12 s",
+     "texte": "Lien en bio."
+    }
+   ],
+   "legende": "Trace ta boucle gratuite : lien en bio.\n\nTraceo trace ton parcours de course à pied en boucle depuis chez toi, dans le navigateur de ton téléphone, sans appli à télécharger et sans compte pour ta première sortie.\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Pas besoin d'appli pour ton footing du lundi #running",
+   "pourquoi": "Lève le frein « encore une appli » avec un fait réel du produit.",
+   "note_accroche": 35.1
+  },
+  {
+   "id": "s12",
+   "rang": 12,
+   "titre": "Coureurs du lundi soir",
+   "mecanique": "The Callout (#14)",
+   "duree": 13,
+   "accroche": "Coureurs de lundi soir : arrêtez le même tour, regardez ça.",
+   "ecrans": [
+    {
+     "t": "0–3 s",
+     "texte": "Coureurs du lundi soir."
+    },
+    {
+     "t": "3–6 s",
+     "texte": "Arrêtez le même tour."
+    },
+    {
+     "t": "6–10 s",
+     "texte": "Règle une distance, ta boucle sort par des rues neuves."
+    },
+    {
+     "t": "10–13 s",
+     "texte": "Retour à ta porte. Lien en bio."
+    }
+   ],
+   "legende": "Envoie-le à ton groupe de course du lundi.\n\nRègle une distance de 2 à 42 km : Traceo trace ton parcours de course à pied en boucle depuis chez toi, par des rues que tu n'as jamais courues. (Illustration)\n\n#running #courseapied #footing #parcoursrunning",
+   "titre_youtube": "Coureurs du lundi soir : arrêtez le même tour #running",
+   "pourquoi": "Interpelle une cible précise, à partager en groupe.",
+   "note_accroche": 30.0
+  }
+ ]
+}
